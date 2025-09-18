@@ -57,7 +57,7 @@ export default function LoginPage() {
       <div className="w-full max-w-md space-y-8 rounded-xl bg-white p-10 shadow-lg">
         <div>
           <h2 className="text-center text-3xl font-bold tracking-tight text-slate-900">
-            Acessar sua conta
+            Acessar sua conta agora
           </h2>
         </div>
         <form className="space-y-6" onSubmit={handleSubmit(onSubmit)}>
